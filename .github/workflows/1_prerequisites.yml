@@ -13,8 +13,8 @@ on:
       - .python-version
       - requirements.txt
       - requirements.lock
-      - pyproject.toml
-      - vol1/**/*.py
+      - 1_prerequisites/pyproject.toml
+      - 1_prerequisites/**/*.py
   pull_request:
     paths:
       - .github/actions/setup-python/action.yml
@@ -22,8 +22,8 @@ on:
       - .python-version
       - requirements.txt
       - requirements.lock
-      - pyproject.toml
-      - vol1/**/*.py
+      - 1_prerequisites/pyproject.toml
+      - 1_prerequisites/**/*.py
 
 permissions:
   contents: read
@@ -47,8 +47,8 @@ jobs:
             - .python-version
             - requirements.txt
             - requirements.lock
-            - pyproject.toml
-            - vol1/**/*.py
+            - 1_prerequisites/pyproject.toml
+            - 1_prerequisites/**/*.py
   flake8:
     timeout-minutes: 10
     runs-on: ubuntu-latest
